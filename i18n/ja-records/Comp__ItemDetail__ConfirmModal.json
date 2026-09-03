@@ -1,0 +1,5 @@
+{
+ "confirmDeleteItem": "本当にこの項目をゴミ箱に移動しますか？一定期間内であればゴミ箱から復元可能です。",
+ "confirmDeleteFile": "本当にこのファイルを削除しますか？",
+ "confirmDeleteAllFiles": "本当にこれらのファイルをすべて削除しますか？"
+}

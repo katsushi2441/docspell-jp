@@ -1,0 +1,8 @@
+{
+ "selectConnection": "接続を選択...",
+ "sendVia": "送信方法",
+ "sendViaInfo": "通知メールを送信する際に使用するSMTP接続です。",
+ "recipients": "宛先",
+ "recipientsInfo": "1つ以上のメールアドレスを入力してください。各アドレスの入力後は「Return」キーを押して確定します。",
+ "recipientsRequired": "少なくとも1つの宛先が必要です。"
+}

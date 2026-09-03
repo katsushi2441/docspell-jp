@@ -1,0 +1,20 @@
+{
+ "reset": "リセット",
+ "allFilesOneItem": "すべてのファイルが1つのアイテムとして扱われます",
+ "skipExistingFiles": "Docspellに既に存在するファイルはスキップします",
+ "language": "言語",
+ "languageInfo": "テキスト抽出および分析に使用されます。コレクションの ",
+ "uploadErrorMessage": "一部のファイルのアップロード中にエラーが発生しました。",
+ "allFilesUploaded": "すべてのファイルをアップロードしました",
+ "line1": "ファイルのアップロードが完了しました。 ",
+ "itemsPage": "アイテムページ",
+ "line2": " 後でファイルが届く場所です。または ",
+ "processingPage": "処理ページ",
+ "line3": " で現在の処理状況を確認してください。",
+ "resetLine1": " をクリックして ",
+ "resetLine2": " 追加のファイルをアップロードします。",
+ "selectedFiles": "選択したファイル",
+ "flattenArchives": "zipファイルの内容を個別のアイテムとして展開します。複数の添付ファイルを含む単一のドキュメントとは異なります。",
+ "priority": "優先度",
+ "priorityInfo": "アップロードされたファイルの処理時にスケジューラーで使用される優先度です。"
+}

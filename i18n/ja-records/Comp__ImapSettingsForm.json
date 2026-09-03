@@ -1,0 +1,15 @@
+{
+ "connectionNamePlaceholder": "接続名（例: 'gmail.com'）",
+ "connectionNameInfo": "接続名には空白や特殊文字を含めないでください。",
+ "imapHost": "IMAPホスト",
+ "imapHostPlaceholder": "IMAPホスト名（例: 'mail.gmail.com'）",
+ "imapPort": "IMAPポート",
+ "imapUser": "IMAPユーザー",
+ "imapUserPlaceholder": "IMAPユーザー名（例: 'your.name@gmail.com'）",
+ "imapPassword": "IMAPパスワード",
+ "imapPasswordPlaceholder": "パスワード",
+ "ssl": "SSL",
+ "ignoreCertCheck": "証明書チェックを無視する",
+ "enableOAuth2": "OAuth2認証を有効にする",
+ "oauth2Info": "これを有効にすると、パスワードをアクセストークンとして使用してXOAuth経由で接続できるようになります。"
+}

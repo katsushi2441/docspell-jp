@@ -1,0 +1,8 @@
+{
+ "default": "デフォルト",
+ "welcomeName": "ウェルカムメッセージ",
+ "welcomeTitle": "# Docspellへようこそ",
+ "welcomeBody": "Docspellはドキュメントを整理します。",
+ "summaryName": "概要",
+ "newDocsName": "新しいドキュメント"
+}

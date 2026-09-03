@@ -1,0 +1,15 @@
+{
+ "addSourceUrl": "ソースURLを追加",
+ "newSource": "新規ソース",
+ "publicUploads": "公開アップロード",
+ "sourceInfoText": "このソースは、誰でもファイルを送信するために使用できるURLを定義します： ",
+ "publicUploadPage": "公開アップロードページ",
+ "copyToClipboard": "クリップボードにコピー",
+ "openInNewTab": "新しいタブ/ウィンドウで開く",
+ "publicUploadUrl": "公開APIアップロードURL",
+ "reallyDeleteSource": "本当にこのソースを削除しますか？",
+ "createNewSource": "新規ソースを作成",
+ "deleteThisSource": "このソースを削除",
+ "errorGeneratingQR": "QRコードの生成エラー",
+ "correctFormErrors": "フォーム内のエラーを修正してください。"
+}

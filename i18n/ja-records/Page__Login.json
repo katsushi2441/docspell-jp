@@ -1,0 +1,16 @@
+{
+ "loginToDocspell": "Docspellにログイン",
+ "username": "ユーザー名",
+ "collectiveSlashLogin": "Collective / ログイン",
+ "password": "パスワード",
+ "rememberMe": "ログイン状態を保持する",
+ "loginPlaceholder": "ログイン",
+ "passwordPlaceholder": "パスワード",
+ "loginButton": "ログイン",
+ "loginSuccessful": "ログインに成功しました",
+ "noAccount": "アカウントをお持ちでないですか？",
+ "signupLink": "新規登録！",
+ "otpCode": "認証コード",
+ "or": "または",
+ "oidcLogoutPending": "Docspellからログアウトしましたが、認証プロバイダー側でログイン状態が維持されている可能性があります。そちらでもログアウトするか、下のリンクをクリックして再度ログインしてください。"
+}

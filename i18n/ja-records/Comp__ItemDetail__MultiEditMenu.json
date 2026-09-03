@@ -1,0 +1,11 @@
+{
+ "tagModeAddInfo": "選択したすべてのアイテムに、ここで選んだタグが*追加*されます。",
+ "tagModeRemoveInfo": "選択したすべてのアイテムから、ここで選んだタグが*削除*されます。",
+ "tagModeReplaceInfo": "選択したアイテムのタグを、ここで選んだタグに*置き換えます*。",
+ "chooseDirection": "方向を選択…",
+ "confirmUnconfirm": "メタデータの確定/未確定",
+ "confirm": "確定",
+ "unconfirm": "未確定",
+ "changeTagMode": "タグ編集モードの変更",
+ "dueDateTab": "期限"
+}

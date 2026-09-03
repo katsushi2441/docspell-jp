@@ -1,0 +1,8 @@
+{
+ "queryLabel": "検索",
+ "userLocation": "ユーザー範囲",
+ "userLocationText": "ブックマークした検索はあなたのみが利用できます",
+ "collectiveLocation": "共通範囲",
+ "collectiveLocationText": "ブックマークした検索はすべてのユーザーが利用および編集できます",
+ "nameExistsWarning": "この名前のブックマークは既に存在します。別の名前を選択してください。"
+}

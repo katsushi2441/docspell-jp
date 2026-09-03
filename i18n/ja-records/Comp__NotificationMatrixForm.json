@@ -1,0 +1,5 @@
+{
+ "homeServer": "Homeserver URL",
+ "roomId": "ルームID",
+ "accessKey": "アクセストークン"
+}

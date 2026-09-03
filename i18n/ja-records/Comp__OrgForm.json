@@ -1,0 +1,9 @@
+{
+ "shortName": "略称",
+ "use": "使用する",
+ "useAsCorrespondent": "連絡先として使用する",
+ "dontUseForSuggestions": "提案には使用しないでください。",
+ "address": "住所",
+ "contacts": "連絡先",
+ "notes": "備考"
+}

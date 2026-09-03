@@ -1,0 +1,7 @@
+{
+ "newPerson": "新規ユーザー",
+ "createNewPerson": "新しいユーザーを作成",
+ "reallyDeletePerson": "このユーザーを本当に削除しますか？",
+ "deleteThisPerson": "このユーザーを削除",
+ "correctFormErrors": "フォームの入力内容を修正してください。"
+}

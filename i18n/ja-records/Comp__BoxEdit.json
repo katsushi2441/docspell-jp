@@ -1,0 +1,11 @@
+{
+ "namePlaceholder": "ボックス名",
+ "visible": "表示",
+ "decorations": "ボックスの装飾",
+ "colspan": "列の幅",
+ "contentProperties": "コンテンツ",
+ "reallyDeleteBox": "このボックスを本当に削除しますか？",
+ "moveToLeft": "左へ移動",
+ "moveToRight": "右へ移動",
+ "deleteBox": "ボックスを削除"
+}

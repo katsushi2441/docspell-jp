@@ -1,0 +1,6 @@
+{
+ "gotifyUrl": "Gotify URL",
+ "appKey": "App Key",
+ "priority": "優先度",
+ "priorityInfo": "通知の挙動を制御するメッセージの重要度を示す数値です。数値が高いほど重要度が高くなります。"
+}

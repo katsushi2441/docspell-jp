@@ -1,0 +1,11 @@
+{
+ "downloadFileTypeLabel": "ファイル形式",
+ "noResults": "ダウンロード可能な結果はありません。",
+ "close": "閉じる",
+ "downloadPreparing": "ダウンロードの準備中です…",
+ "downloadTooLarge": "ファイルサイズが大きすぎます。",
+ "downloadReady": "ダウンロードの準備が完了しました！",
+ "downloadCreateText": "サーバー上でダウンロードファイルを生成します。準備ができると、ボタンからzipファイルをダウンロードできます。",
+ "downloadCreate": "ダウンロードを作成",
+ "downloadNow": "今すぐダウンロード"
+}

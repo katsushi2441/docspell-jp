@@ -1,0 +1,9 @@
+{
+ "newBookmark": "新しいブックマーク",
+ "reallyDeleteBookmark": "このブックマークを本当に削除しますか？",
+ "createNewBookmark": "新しいブックマークを作成",
+ "deleteThisBookmark": "このブックマークを削除",
+ "correctFormErrors": "フォームの入力内容を修正してください。",
+ "userBookmarks": "個人のブックマーク",
+ "collectiveBookmarks": "共有のブックマーク"
+}

@@ -1,0 +1,14 @@
+{
+ "reallyDeleteField": "このカスタムフィールドを本当に削除しますか？",
+ "createCustomField": "新しいカスタムフィールドを作成します。",
+ "modifyTypeWarning": "形式を変更すると、 ",
+ "nameInfo": "名前はこのフィールドを一意に識別します。有効な ",
+ "fieldFormat": "フィールド形式",
+ "fieldFormatInfo": "フィールドには形式が必要です。値は以下で検証されます： ",
+ "label": "ラベル",
+ "labelInfo": "このフィールドのユーザー定義ラベルです。これは、 ",
+ "deleteThisField": "このフィールドを削除",
+ "fieldNameRequired": "名前を入力してください。",
+ "fieldTypeRequired": "タイプを選択してください。",
+ "updateSuccessful": "フィールドを保存しました。"
+}

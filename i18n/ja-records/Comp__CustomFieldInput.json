@@ -1,0 +1,5 @@
+{
+ "errorNoValue": "値を入力してください",
+ "errorNoNumber": "番号が指定されていません",
+ "errorNoAmount": "金額が指定されていません"
+}

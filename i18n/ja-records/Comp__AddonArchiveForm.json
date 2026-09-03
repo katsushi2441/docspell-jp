@@ -1,0 +1,5 @@
+{
+ "addonUrl": "アドオンURL",
+ "addonUrlPlaceholder": "例: https://github.com/some-user/project/refs/tags/1.0.zip",
+ "installInfoText": "リモートのアドオンZIPファイルのURLのみ対応しています。"
+}
