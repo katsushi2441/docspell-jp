@@ -491,5 +491,6 @@
  "outgoing, you can set it here. Otherwise it will be guessed from looking ": "送信時については、ここで設定できます。それ以外の場合は、内容から推測されます。 ",
  "sent mails": "送信済みメール",
  "shares": "共有",
- "your e-mail (imap) settings.": "お使いのe-mail（IMAP）設定"
+ "your e-mail (imap) settings.": "お使いのe-mail（IMAP）設定",
+ "default language is used if not specified here.": "指定しない場合は、コレクションの既定言語が使われます。"
 }

@@ -3,3 +3,4 @@
 /docker/
 /outputs/
 __pycache__/
+/scripts/shots_*.py

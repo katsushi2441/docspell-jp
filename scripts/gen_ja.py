@@ -57,6 +57,9 @@ def translate_block(body: str, fieldmap: dict, litmap: dict) -> tuple[str, int, 
 
     body = STR.sub(repl_lit, body)
     body = REF.sub(r'\1.ja', body)
+    # 関数型gbは日付書式に言語コンストラクタを直書き(例: DF.formatDateLong English tz)。ja では Japanese に。
+    body = re.sub(r'\b(format(?:Date(?:Time)?(?:Long|Short))?)\s+English\b', r'\1 Japanese', body)
+    body = re.sub(r'\bEnglish\s+tz\b', 'Japanese tz', body)
     return body, n_ok, n_miss
 
 
