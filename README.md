@@ -19,7 +19,7 @@ sbt "webapp/Compile/resources"
 生成結果は v0.43.0 / master(0.44.0-SNAPSHOT) でビルドが通り、`docspell-app.js` に日本語が含まれることを確認済みです（2026-09-04）。
 
 ## 本家への取り込み
-日本語 UI 言語の追加は、本家のプルリクエスト [#3349](https://github.com/eikek/docspell/pull/3349) として **2026-12-11 に master へ取り込まれました**。次の正式版からは、本リポジトリを使わずに設定で日本語を選べます。正式版が出るまでは、本リポジトリでビルドしてください。
+日本語 UI 言語の追加は、本家のプルリクエスト [#3349](https://github.com/eikek/docspell/pull/3349) として **2026-12-11 に master へ取り込まれました**。次の正式版からは、本リポジトリを使わずに設定で日本語を選べます。本家の開発版（Nightly、2026-12-11 以降）にはすでに日本語が入っています。正式版（v0.43.0）で使う場合は、本リポジトリでビルドしてください。
 
 ## 解説記事
 - https://exbridge.jp/vibeblog/2026-09-04-docspell-japanese-guide.html
