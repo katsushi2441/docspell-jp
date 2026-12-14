@@ -5,17 +5,19 @@
 - `i18n/ja-records/*.json` — レコード型 `gb` の項目名→日本語（91モジュール・563語）
 - `i18n/ja-function-literals.json` — 関数型 `gb` 内の文字列→日本語（493語）
 - `scripts/extract_gb.py` — 本家ソースから `gb` の文字列を抽出
-- `scripts/gen_ja.py` — 本家ソースツリーに `ja` を生成（UiLanguage / Messages.elm / DateFormat.elm のパッチ＋全 Messages モジュールへの `ja` 追加）。`DOCSPELL_ELM_ROOT` で対象ツリーを指定
+- `scripts/gen_ja.py` — `i18n/` の訳を読み、本家ソースツリーに `ja` を生成（UiLanguage / Messages.elm / DateFormat.elm のパッチ＋全 Messages モジュールへの `ja` 追加）。`DOCSPELL_ELM_ROOT` で対象ツリーを指定
 - `scripts/translate_*.py` — ローカルLLM(Ollama)で翻訳（再現用・`OLLAMA_URL` で指定）
 
 ## 使い方（本家ソースに日本語を足してビルド）
 
 ```bash
-git clone https://github.com/eikek/docspell && cd docspell
+git clone https://github.com/eikek/docspell && cd docspell && git checkout v0.43.0
 DOCSPELL_ELM_ROOT=$PWD/modules/webapp/src/main/elm python3 /path/to/docspell-jp/scripts/gen_ja.py
 # ビルド: JDK17 + sbt + (modules/webapp で npm ci → node_modules/.bin を PATH に)
 sbt "webapp/Compile/resources"
 ```
+本家の master には日本語がすでに入っているので、このスクリプトを当てるのは正式版 v0.43.0 のソースです。ビルドすると `modules/webapp/target/scala-2.13/resource_managed/main/META-INF/resources/webjars/docspell-webapp/0.43.0/` に `docspell-app.js` と `docspell.css` ができます。
+
 生成結果は v0.43.0 / master(0.44.0-SNAPSHOT) でビルドが通り、`docspell-app.js` に日本語が含まれることを確認済みです（2026-09-04）。
 
 ## 本家への取り込み

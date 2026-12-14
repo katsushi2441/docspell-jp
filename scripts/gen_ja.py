@@ -8,17 +8,24 @@
 - 言語登録: Messages/UiLanguage.elm(型・all)、Messages.elm(ja レコードと case)、
   Messages/DateFormat.elm(日付書式 ja と case)。
 - 各モジュールの `module ... exposing (...)` に `ja` を追加。
-入力: outputs/ja/<module>.json(レコード型: field→訳), outputs/ja_function_literals.json(原文→訳)
+入力: i18n/ja-records/<module>.json(レコード型: field→訳), i18n/ja-function-literals.json(原文→訳)
 """
 import glob, json, os, re, sys
 
-ROOT = '/home/kojima/work/docspell-jp'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # このリポジトリ
 E = os.environ.get('DOCSPELL_ELM_ROOT', f'{ROOT}/upstream/modules/webapp/src/main/elm')
 M = f'{E}/Messages'
+# 訳は公開している i18n/ を読む(outputs/ は作業用で git に入っていない)。
+REC_DIR = f'{ROOT}/i18n/ja-records' if os.path.isdir(f'{ROOT}/i18n/ja-records') else f'{ROOT}/outputs/ja'
+LIT_FILE = f'{ROOT}/i18n/ja-function-literals.json' if os.path.exists(f'{ROOT}/i18n/ja-function-literals.json') else f'{ROOT}/outputs/ja_function_literals.json'
 rec = {}
-for f in glob.glob(f'{ROOT}/outputs/ja/*.json'):
+for f in glob.glob(f'{REC_DIR}/*.json'):
     rec[os.path.basename(f)[:-5]] = json.load(open(f, encoding='utf-8'))
-lit = json.load(open(f'{ROOT}/outputs/ja_function_literals.json', encoding='utf-8')) if os.path.exists(f'{ROOT}/outputs/ja_function_literals.json') else {}
+lit = json.load(open(LIT_FILE, encoding='utf-8')) if os.path.exists(LIT_FILE) else {}
+if not rec or not lit:
+    sys.exit(f'訳が読めません: {REC_DIR} / {LIT_FILE}')
+if not os.path.isdir(M):
+    sys.exit(f'Elm のソースがありません: {M}(DOCSPELL_ELM_ROOT に modules/webapp/src/main/elm を指定)')
 
 STR = re.compile(r'"((?:[^"\\]|\\.)*)"')
 REF = re.compile(r'\b(Messages(?:\.[A-Z][A-Za-z0-9]*)+)\.gb\b')
